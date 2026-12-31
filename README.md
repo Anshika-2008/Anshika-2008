@@ -1,3 +1,4 @@
+![](https://komarev.com/ghpvc/?username=Anshika-2008&color=blueviolet)
 ## Hi there 👋
 
 <!--
