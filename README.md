@@ -1,5 +1,5 @@
 ![](https://komarev.com/ghpvc/?username=Anshika-2008&color=blueviolet)
-## Hi there 👋
+<!-- ## Hi there 👋 -->
 
 <!--
 **Anshika-2008/Anshika-2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
